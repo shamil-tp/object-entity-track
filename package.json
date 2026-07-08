@@ -1,0 +1,30 @@
+{
+  "name": "object-entity-tracker",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000o\u0000b\u0000j\u0000e\u0000c\u0000t\u0000-\u0000e\u0000n\u0000t\u0000i\u0000t\u0000y\u0000-\u0000t\u0000r\u0000a\u0000c\u0000k\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index",
+    "start": "node index"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shamil-tp/object-entity-track.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shamil-tp/object-entity-track/issues"
+  },
+  "homepage": "https://github.com/shamil-tp/object-entity-track#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.4",
+    "nodemon": "^3.1.14"
+  }
+}
